@@ -1,4 +1,4 @@
-# How to run this from terminal without ide'
+# How to run this from terminal without ide
 below are the steps I followed when ensuring I could run the files from the terminal
 assuming the folder is saved in you downloads folder you would run the following two commands
 "cd Downloads" (or replace Downloads with where the folder is stored)
@@ -48,7 +48,7 @@ Create an empty repository under your own account. Replace the URL below with yo
 
 ```sh
 git remote rename origin upstream
-git remote add origin <your-repository-url>
+git remote add origin <https://github.com/edge57244-code/Austin-Dickerson-USI-PathFinder>
 git remote -v
 git branch --show-current
 git push -u origin main
