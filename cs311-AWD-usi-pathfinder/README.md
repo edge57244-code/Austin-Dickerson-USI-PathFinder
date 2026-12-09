@@ -1,3 +1,15 @@
+# How to run this from terminal without ide'
+below are the steps I followed when ensuring I could run the files from the terminal
+assuming the folder is saved in you downloads folder you would run the following two commands
+"cd Downloads" (or replace Downloads with where the folder is stored)
+followed by
+"cd cs311-AWD-usi-pathfinder" (or whatever you have changed the folder name to)
+then you will be in the directory of the folder
+run the two commands
+"py RunCampus" 
+"py TestPathfinder"
+this should run the files from the terminal without needing an ide
+
 # USI Pathfinder
 
 CS311 · 100 points · Due December 9, 2026 at 11:59 PM Central
